@@ -3,5 +3,6 @@
 <img width="536" height="773" alt="image" src="https://github.com/user-attachments/assets/3d426ba2-d977-437a-af50-677113c70c0f" />
 
 
-<img width="714" height="1062" alt="DiagramaUML drawio" src="https://github.com/user-attachments/assets/d37b7a25-a55e-4521-8a19-cd14267c09a3" />
 
+
+<img width="1064" height="1547" alt="UML drawio" src="https://github.com/user-attachments/assets/8a849bdb-1971-4a60-9f4e-1982cbd44cb6" />
