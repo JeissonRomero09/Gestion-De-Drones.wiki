@@ -1,5 +1,6 @@
 
-<img width="1064" height="1548" alt="UMLFinal drawio" src="https://github.com/user-attachments/assets/9aa3ca9c-9bbf-4003-ae11-c60ebf8caba9" />
 
 
+
+<img width="1615" height="1812" alt="UMLFinal drawio" src="https://github.com/user-attachments/assets/dc91fbfc-022c-455e-b04a-83daa6499140" />
 
