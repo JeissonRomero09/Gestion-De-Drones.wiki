@@ -1,5 +1,4 @@
 
 
+<img width="365" height="125" alt="image" src="https://github.com/user-attachments/assets/4ef76596-c56f-4e6c-9db0-e29d5076e6f4" />
 
-
-<img width="2417" height="1712" alt="UmlFinal" src="https://github.com/user-attachments/assets/a6308647-47b6-4b8d-b6bb-9eb8bbb131b1" />
