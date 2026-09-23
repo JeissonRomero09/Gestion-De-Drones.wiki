@@ -1,1 +1,1 @@
-<img width="2417" height="3400" alt="UML" src="https://github.com/user-attachments/assets/4fd539de-a0b1-4fa3-ae3a-4a6f35b753cf" />
+<img width="2417" height="2400" alt="UML" src="https://github.com/user-attachments/assets/4fd539de-a0b1-4fa3-ae3a-4a6f35b753cf" />
